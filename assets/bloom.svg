@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-58 -58 116 116">
+<defs><ellipse id="petal" cy="-35.5" rx="13.3" ry="19.7" fill="#ff692e"/></defs>
+<g stroke="#fffbf4" fill="#ff692e" stroke-width="4" stroke-linejoin="round">
+<path d="M0-55 Q11-55 13-43 Q21-53 31-46 Q40-40 35-30 Q46-34 52-23 Q56-13 45-6 Q57-3 55 9 Q53 20 41 19 Q49 29 40 38 Q32 46 22 39 Q23 52 11 55 Q0 57-5 45 Q-12 56-23 51 Q-33 46-29 34 Q-40 39-47 30 Q-54 20-43 12 Q-56 11-56 0 Q-56-12-44-13 Q-53-22-47-31 Q-40-41-30-35 Q-34-47-22-52 Q-10-56-6-45 Q-6-53 0-55Z"/>
+</g>
+<g fill="#231d17"><ellipse cx="-10" cy="-8.3" rx="3.2" ry="7.6"/><ellipse cx="11" cy="-8.3" rx="3.2" ry="7.6"/></g>
+<path d="M-22 5C-18 26 13 33 24 4" fill="none" stroke="#231d17" stroke-width="3.7" stroke-linecap="round"/>
+</svg>

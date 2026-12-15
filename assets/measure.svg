@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+ <pattern id="grid" width="80" height="46" patternUnits="userSpaceOnUse"><path d="M0 0L80 46M0 46L80 0" stroke="#fff9e5" stroke-opacity=".17" stroke-width="1"/></pattern>
+ <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#ff9b54"/><stop offset="1" stop-color="#f65713"/></linearGradient>
+ <linearGradient id="oak" x2="1" y2="1"><stop stop-color="#ffca77"/><stop offset="1" stop-color="#cf6931"/></linearGradient>
+ <pattern id="boards" width="190" height="50" patternUnits="userSpaceOnUse"><rect width="190" height="50" fill="url(#oak)"/><path d="M0 0H190M0 25H190M60 0V25M150 25V50" stroke="#8a421c" stroke-width="2.2"/><path d="M0 6H190 M0 18H34Q48 10 64 18H190 M0 38H30 Q80 28 119 37H190M0 44H89M112 43H154 M82 13H152" fill="none" stroke="#883a0d" stroke-opacity=".58"/><path d="M0 10H56 M80 21H190M0 28H118M128 47H190" stroke="#ffdea4" stroke-width="1.6"/></pattern>
+ <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#f8e9bd"/><stop offset="1" stop-color="#d7aa77"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-90%" width="200%" height="320%"><feGaussianBlur stdDeviation="18"/></filter>
+ <g id="plane">
+ <path d="M158 251L402 391L642 251V266L402 406L158 266Z" fill="#913318"/>
+ <path d="M158 250L402 390V404L158 264Z" fill="#f2a14f"/>
+ <rect width="280" height="280" transform="matrix(.87 .5 -.86 .5 399 110)" fill="url(#boards)" stroke="#693c21" stroke-width="2"/>
+ </g>
+</defs>
+<path fill="url(#bg)" d="M0 0H800V500H0Z"/><path d="M0 0H800V500H0Z" fill="url(#grid)"/>
+<path d="M168 310L400 176 650 309 426 454Z" fill="#8a2306" opacity=".5" filter="url(#shadow)"/>
+<path d="M158 293 400 153 642 293 642 318 402 457 158 318Z" fill="#833216"/>
+<path d="M158 293 402 432 402 457 158 318Z" fill="#f1b878"/>
+<path d="M158 293 400 153 642 293 402 433Z" fill="url(#edge)"/>
+<path d="M158 293 400 153 642 293 402 433Z" fill="#b34316" opacity=".52"/>
+<use href="#plane" transform="translate(0 -10)"/>
+<path d="M159 239 399 100 641 239 402 380Z" fill="#9d3b13" opacity=".22"/>
+<use href="#plane" transform="translate(0 -69)"/>
+<g fill="none" stroke="#fff6e6" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="M126 158 366 19M121 148L132 167M360 10L371 29M678 159L748 199V252M684 350L745 315V269M157 358L98 324V282M99 249V197L147 168"/><path d="M380 177h40m-20-20v40" stroke-width="4.8"/></g>
+<g fill="#fffcf2"><circle cx="158" cy="181" r="9"/><circle cx="642" cy="181" r="9"/><circle cx="400" cy="41" r="9"/><circle cx="402" cy="320" r="9"/></g>
+</svg>
