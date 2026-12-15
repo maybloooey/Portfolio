@@ -182,10 +182,7 @@ select{appearance:none;max-width:100%;font-size:1rem;padding:10px 32px 10px 12px
   .picks{display:grid;grid-template-columns:1fr 1fr}.dialog-foot{font-size:.87rem}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-.credits {position:relative}
-.credits summary {cursor:pointer;color:var(--muted);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--border)}
-.credits p {position:absolute;bottom:calc(100% + 15px);right:0;padding:17px 20px;line-height:1.55;font-size:.92rem;background:#fffdf8;border:1px solid var(--border);border-radius:12px;box-shadow:0 5px 28px #43372512;width:min(310px,85vw);z-index:3}
-@media(max-width:710px){footer{position:relative;justify-content:flex-start}footer span{width:100%}.credits{position:static}.credits p{left:0;right:auto;bottom:calc(100% - 10px)}}
+@media(max-width:710px){footer{position:relative;justify-content:flex-start}footer span{width:100%}}
 
 /* Browse by discipline. */
 .hero{padding:clamp(44px,4.6vw,70px) 0 clamp(58px,6.2vw,92px)}
